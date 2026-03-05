@@ -1,0 +1,18 @@
+{
+  "name": "sqrrl_virtuals_analysis",
+  "displayName": "Sqrrl Virtuals Analysis",
+  "description": "Expert analysis for Virtuals Protocol ecosystem. Get insights on agent revenue, hidden gems, graduation tracking, and aGDP metrics.",
+  "jobFee": 0.6,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirements": {
+    "type": "object",
+    "properties": {
+      "question": {
+        "type": "string",
+        "description": "Your Virtuals question"
+      }
+    },
+    "required": ["question"]
+  }
+}
